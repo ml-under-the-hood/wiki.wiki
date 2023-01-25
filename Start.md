@@ -21,7 +21,7 @@ accelerators. It is designed to be used as a backend for high-level machine
 learning frameworks. The compiler is designed to allow state of the art
 compiler optimizations and code generation of neural network graphs.
 
-![Glow Design](./images/GlowDesign.png)
+![Glow Design](https://github.com/ml-under-the-hood/wiki/blob/main/images/GlowDesign.png)
 
 ## How does it work?
 
@@ -35,7 +35,7 @@ scheduling, static memory allocation and copy elimination. At the lowest level,
 the optimizer performs machine-specific code generation to take advantage of
 specialized hardware features.
 
-![Glow Pipeline](./images/GlowPipeline.png)
+![Glow Pipeline](https://github.com/ml-under-the-hood/wiki/blob/main/images/GlowPipeline.png)
 
 Glow features a lowering phase which enables the compiler to support a high
 number of input operators as well as a large number of hardware targets by

@@ -303,8 +303,9 @@ RUN apt-get -y update && apt-get install -y clang clang-tools \
     pkg-config apt-utils libfmt-dev libc6-dbg gdb valgrind \
     git git-lfs doxygen zsh
 
-RUN update-alternatives --install /usr/bin/clang clang /usr/lib/llvm-10/bin/clang 100 \
-    && update-alternatives --install /usr/bin/clang++ clang++ /usr/lib/llvm-10/bin/clang++ 100 \
+# take care with the llvm version. In my case, I had to change it to llvm-14.
+RUN update-alternatives --install /usr/bin/clang clang /usr/lib/llvm-<version>/bin/clang 100 \
+    && update-alternatives --install /usr/bin/clang++ clang++ /usr/lib/llvm-<version>/bin/clang++ 100 \
     && update-alternatives --install /usr/bin/cc  cc  /usr/bin/clang 100 \
     && update-alternatives --install /usr/bin/c++ c++ /usr/bin/clang++ 100 \
     && update-alternatives --install /usr/bin/python python /usr/bin/python3 30
